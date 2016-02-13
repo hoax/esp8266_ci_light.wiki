@@ -27,12 +27,12 @@ Here some last pictures of the final assembly.
 
 ![img_done2]
 
-[img_construction]: https://github.com/hoax/esp8266_ci_light/blob/master/documentation/images/0_construction.png
-[img_prepare_plates]: https://github.com/hoax/esp8266_ci_light/blob/master/documentation/images/1_prepare_plates.jpg
-[img_plate_with_leds]: https://github.com/hoax/esp8266_ci_light/blob/master/documentation/images/2_plate_with_leds.jpg
-[img_improved_red_light]: https://github.com/hoax/esp8266_ci_light/blob/master/documentation/images/3_improved_red_light.jpg
-[img_led_plate_fixture_top]: https://github.com/hoax/esp8266_ci_light/blob/master/documentation/images/4_led_plate_fixture_top.jpg
-[img_led_plate_fixture_bottom]: https://github.com/hoax/esp8266_ci_light/blob/master/documentation/images/5_led_plate_fixture_bottom.jpg
-[img_led_plate_fixture_case]: https://github.com/hoax/esp8266_ci_light/blob/master/documentation/images/6_led_plate_fixture_case.jpg
-[img_done]: https://github.com/hoax/esp8266_ci_light/blob/master/documentation/images/7_done.jpg
-[img_done2]: https://github.com/hoax/esp8266_ci_light/blob/master/documentation/images/8_done2.jpg
+[img_construction]: https://github.com/hoax/esp8266_ci_light/blob/documentation/images/0_construction.png
+[img_prepare_plates]: https://github.com/hoax/esp8266_ci_light/blob/documentation/images/1_prepare_plates.jpg
+[img_plate_with_leds]: https://github.com/hoax/esp8266_ci_light/blob/documentation/images/2_plate_with_leds.jpg
+[img_improved_red_light]: https://github.com/hoax/esp8266_ci_light/blob/documentation/images/3_improved_red_light.jpg
+[img_led_plate_fixture_top]: https://github.com/hoax/esp8266_ci_light/blob/documentation/images/4_led_plate_fixture_top.jpg
+[img_led_plate_fixture_bottom]: https://github.com/hoax/esp8266_ci_light/blob/documentation/images/5_led_plate_fixture_bottom.jpg
+[img_led_plate_fixture_case]: https://github.com/hoax/esp8266_ci_light/blob/documentation/images/6_led_plate_fixture_case.jpg
+[img_done]: https://github.com/hoax/esp8266_ci_light/blob/documentation/images/7_done.jpg
+[img_done2]: https://github.com/hoax/esp8266_ci_light/blob/documentation/images/8_done2.jpg
