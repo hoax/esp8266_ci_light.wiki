@@ -22,12 +22,15 @@ Now that the build is finished and I verified everything is ok I could remove it
 The heat shrink tubing contains the stepdown module. I added the tubing to prevent any changes on the potentiometer which sets the output voltage.
 
 The tree pairs of Wago 236 connectors are for the LEDs, orange is 12 volts and blue the switched ground connection. The connector block on the right side is for the power supply: blue is ground, orange (middle) is 12 volts and orange (left) is 3.9 volts (or something close to that, remember the linear voltage regulator behind that connector).
-![schematic](https://github.com/hoax/esp8266_ci_light/blob/documentation/images/10_electronics_top_with_esp8266.jpg)
+![top view with esp8266](https://github.com/hoax/esp8266_ci_light/blob/documentation/images/10_electronics_top_with_esp8266.jpg)
 
 ### Top view without esp8266 in place:
 The three pin connector on top of the board provides access to the serial port of the esp8266 to enable in-circuit-programming and basic debugging.
-![schematic](https://github.com/hoax/esp8266_ci_light/blob/documentation/images/11_electronics_top_without_esp8266.jpg)
+
+The three pin connector at the left provides access to 3.3v, GND and pin 2 (gpio 4) but is currently not used (hence not included in the schematic).
+
+![top view without esp8266](https://github.com/hoax/esp8266_ci_light/blob/documentation/images/11_electronics_top_without_esp8266.jpg)
 
 ### Bottom view:
 These three black components are the N-Channel MOSFETS ([IRLML 6244](http://www.irf.com/product-info/datasheets/data/irlml6244pbf.pdf))
-![schematic](https://github.com/hoax/esp8266_ci_light/blob/documentation/images/12_electrionics_bottom.jpg)
+![bottom view](https://github.com/hoax/esp8266_ci_light/blob/documentation/images/12_electrionics_bottom.jpg)
