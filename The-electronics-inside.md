@@ -25,6 +25,7 @@ The tree pairs of Wago 236 connectors are for the LEDs, orange is 12 volts and b
 ![schematic](https://github.com/hoax/esp8266_ci_light/blob/documentation/images/10_electronics_top_with_esp8266.jpg)
 
 ### Top view without esp8266 in place:
+The three pin connector on top of the board provides access to the serial port of the esp8266 to enable in-circuit-programming and basic debugging.
 ![schematic](https://github.com/hoax/esp8266_ci_light/blob/documentation/images/11_electronics_top_without_esp8266.jpg)
 
 ### Bottom view:
