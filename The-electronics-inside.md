@@ -5,7 +5,7 @@ As the project name already reveals the electronics are build around an esp8266 
 
 ## Switching the LEDs
 
-As the esp8266 runs on 3.3 volts and the LEDs run on 12 volts I use IRLML 6244 N-Channel MOSFETs as an intermediate switch.
+As the esp8266 runs on 3.3 volts and the LEDs run on 12 volts I use [IRLML 6244](http://www.irf.com/product-info/datasheets/data/irlml6244pbf.pdf) N-Channel MOSFETs as an intermediate switch.
 
 ## Power supply
 I use an external 12 volts power supply to run the lamp. For the 3.3 volts I use a small buck converter module I bought on AliExpress (http://aliexpress.com/item/Mini-3A-DC-DC-LM2596-Power-Supply-Module-5pcs/32475733964.html) to generate 3.9 volts followed by an TS2950-CT33 linear voltage regulator for the final 3.3 volts. 
