@@ -1,6 +1,7 @@
 As the project name already reveals the electronics are build around an esp8266 microcontroller. An esp8266-201 module to be precise. But any module works as long as it has four IO pins available:
   * Pins 5, 6 and 7 are used to control the tree colors. A 200 Hz PWM is used to dim the LEDs.
   * Pin 3 is attached to ground through a button.
+(Pin numbers are from nodemcu and not GPIO indices, see [nodemcu documentation](http://nodemcu.readthedocs.org/en/dev/en/modules/gpio/))
 
 ## Switching the LEDs
 
